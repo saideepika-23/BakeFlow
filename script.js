@@ -4441,35 +4441,7 @@ if (totalOrdersElement) {
     ? "Home Delivery"
     : "Pickup / Self Collection"}
 </p>
-
-<p>
-  <strong>📍 Delivery Area:</strong>
-  ${order.delivery_area || "N/A"}
-</p>
-
-<p>
-  <strong>🏠 Address:</strong>
-  ${order.delivery_address || "N/A"}
-</p>
-
-<p>
-  <strong>📏 Distance:</strong>
-  ${order.delivery_distance || "N/A"}
-</p>
-
-<p>
-  <strong>💰 Delivery Charge:</strong>
-  ₹${order.delivery_charge || 0}
-</p>
-
-<p>
-  <strong>📍 Delivery Location:</strong>
-  ${
-    order.delivery_latitude && order.delivery_longitude
-      ? `${order.delivery_latitude}, ${order.delivery_longitude}`
-      : "Location not available"
-  }
-</p>  
+  
 <p>
   <strong>🚚 Delivery Type:</strong>
   ${order.delivery_type === "home_delivery"
@@ -4519,11 +4491,6 @@ if (totalOrdersElement) {
       <p>
         <strong>🔢 Quantity:</strong>
         ${order.quantity || "N/A"}
-      </p>
-
-      <p>
-        <strong>📍 Delivery Area:</strong>
-        ${order.delivery_area || "N/A"}
       </p>
 
       <p>
