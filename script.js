@@ -4420,11 +4420,10 @@ if (totalOrdersElement) {
       .replace(/\s+/g, "-");
 
   const deliveryLocation =
-    order.delivery_latitude &&
-    order.delivery_longitude
-      ? `${order.delivery_latitude}, ${order.delivery_longitude}`
-      : "Not available";
-
+  order.customer_location &&
+  order.customer_location.startsWith("https://")
+    ? `<a href="${order.customer_location}" target="_blank" rel="noopener noreferrer">Open Google Maps 📍</a>`
+    : "Location not available";
   return `
     <div
       class="owner-order-card"
