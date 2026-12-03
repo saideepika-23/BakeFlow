@@ -1641,6 +1641,7 @@ const { error: orderSaveError } = await fetch(
       delivery_type: deliveryType,
 delivery_area: deliveryType === "home_delivery" ? area : null,
 delivery_address: deliveryType === "home_delivery" ? deliveryAddress : null,
+customer_location: deliveryType === "home_delivery" ? customerLocationLink : null,
 delivery_distance: deliveryType === "home_delivery" ? deliveryDistance : null,
   order_total: orderTotal,
   required_date: requiredDate
@@ -1842,6 +1843,7 @@ confirmationBox.querySelector("#confirmWhatsAppOrder")
             delivery_type: deliveryType,
 delivery_area: deliveryType === "home_delivery" ? area : null,
 delivery_address: deliveryType === "home_delivery" ? deliveryAddress : null,
+customer_location: deliveryType === "home_delivery" ? customerLocationLink : null,            
 delivery_distance: deliveryType === "home_delivery" ? deliveryDistance : null,
             order_total: orderTotal,
             required_date: requiredDate
