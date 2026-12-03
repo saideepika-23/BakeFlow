@@ -4440,13 +4440,6 @@ if (totalOrdersElement) {
     ? "Home Delivery"
     : "Pickup / Self Collection"}
 </p>
-  
-<p>
-  <strong>🚚 Delivery Type:</strong>
-  ${order.delivery_type === "home_delivery"
-    ? "Home Delivery"
-    : "Pickup / Self Collection"}
-</p>
 
 <p>
   <strong>📍 Delivery Area:</strong>
