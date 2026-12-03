@@ -4357,7 +4357,7 @@ async function loadOwnerOrders() {
         method: "GET",
         headers: {
           "apikey": SUPABASE_KEY,
-          "Authorization": `Bearer ${SUPABASE_KEY}`
+          "Authorization": `Bearer ${localStorage.getItem("ownerAccessToken")}`
         }
       }
     );
